@@ -7,4 +7,4 @@
 // https://developer.apple.com/documentation/xcode/adding-a-build-configuration-file-to-your-project
 
 VERSION = 1.0
-BUILD_NUMBER = 202605021
+BUILD_NUMBER = 202605025
